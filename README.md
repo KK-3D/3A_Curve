@@ -1,4 +1,4 @@
-# 3A_Curve
+# 3A_Curve Modifier
 
 3A_Curve is a mesh modifier for LightWave Layout. Draw a path in the viewport, then use its points to shape a tube, a square-section sweep, or a wall. One modifier can hold several paths. Each has its own curve ID, so you can return to a particular wall or tube and edit its points. You can also animate how much of a path is occupied by geometry and where that geometry sits along it.
 
@@ -13,6 +13,8 @@
 ## Viewport controls
 
 A *span* is the part of a path between two consecutive control points. The *active curve* is the path selected by **Curve ID**. Select its owner and the modifier before editing. Selecting another scene item prevents viewport clicks from changing the modifier's points.
+
+<img width="1433" height="1262" alt="Captura de ecrã 2026-11-18 223002" src="https://github.com/user-attachments/assets/b6837b1a-8ac5-46ff-8f09-d85650ca30db" />
 
 | Input | Action |
 | --- | --- |
